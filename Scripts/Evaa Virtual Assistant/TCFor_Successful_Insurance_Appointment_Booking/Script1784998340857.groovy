@@ -99,7 +99,7 @@ String expectedPatientLocation = "${providerFirstName}, ${location}"
 
 // --- Static UI copy (kept as variables so nothing is re-typed / hardcoded inline) ---
 
-String insuranceCardPhotoText    = 'Insurance Card Photo'
+String insuranceCardPhotoText    = 'Insurance Card Photos'
 String insuranceNameLabelText    = 'Insurance Name'
 String frontSideLabelText        = 'Front Side'
 String uploadFrontHintText       = 'Upload or take a photo of the front of your insurance card'
